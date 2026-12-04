@@ -6,3 +6,11 @@
 //
 
 import Foundation
+
+struct Level: Identifiable, Hashable {
+    let id: String
+    let label: String
+    let description: String
+    let minLen: Int
+    let maxLen: Int
+}

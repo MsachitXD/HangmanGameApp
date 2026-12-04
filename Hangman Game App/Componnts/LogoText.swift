@@ -8,11 +8,20 @@
 import SwiftUI
 
 struct LogoText: View {
+    var size: CGFloat = 40
+
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        HStack(spacing: 0) {
+            Text("HANG")
+                .font(.system(size: size, weight: .thin, design: .monospaced))
+            Text("MAN")
+                .font(.system(size: size, weight: .black, design: .monospaced))
+        }
+        .foregroundColor(AppTheme.primary)
     }
 }
 
 #Preview {
-    LogoText()
+    LogoText(size: 40)
+        .padding()
 }

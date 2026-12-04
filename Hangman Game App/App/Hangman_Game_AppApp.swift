@@ -6,12 +6,30 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct Hangman_Game_AppApp: App {
+    
+    init() {
+        UserDefaults.standard.register(defaults: [
+            "soundEnabled":   true,
+            "hapticsEnabled": true,
+            "timerEnabled":   true
+        ])
+        
+        UserDefaults.standard.set(0, forKey: "totalGames")
+        UserDefaults.standard.set(0, forKey: "totalWins")
+        UserDefaults.standard.set(0, forKey: "totalLosses")
+        UserDefaults.standard.set(0, forKey: "currentStreak")
+        UserDefaults.standard.set(0, forKey: "bestStreak")
+    }
+
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
         }
+        .modelContainer(for: GameRecord.self)
     }
 }

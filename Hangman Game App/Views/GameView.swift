@@ -169,16 +169,20 @@ struct GameView: View {
             // ── Result banner ──
             if vm.isGameOver {
                 ResultBanner(
-                    isWon:        vm.isWon,
-                    word:         vm.word,
-                    onPlayAgain:  {
+                    isWon:         vm.isWon,
+                    word:          vm.word,
+                    wrongCount:    vm.wrongCount,
+                    categoryIcon:  category.icon,
+                    categoryLabel: category.label,
+                    levelLabel:    level.label,
+                    currentStreak: vm.currentStreak,
+                    onPlayAgain:   {
                         showConfetti = false
                         vm.startGame(level: level, category: category)
                     },
-                    onHome:       onHome,
+                    onHome:        onHome,
                     onChangeLevel: onChangeLevel
-                )
-                .transition(.scale.combined(with: .opacity))
+                )                .transition(.scale.combined(with: .opacity))
                 .animation(.spring(response: 0.4, dampingFraction: 0.7), value: vm.isGameOver)
             }
         }

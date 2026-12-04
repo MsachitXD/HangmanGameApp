@@ -30,11 +30,11 @@ Hangman Game App is a fully offline, feature-rich word guessing game for iOS. Bu
 
 | Home | Game | Stats |
 |------|------|-------|
-| _Add screenshot_ | _Add screenshot_ | _Add screenshot_ |
+| <img src="https://github.com/user-attachments/assets/cd80ad20-8659-4e57-b6eb-f7728cb1f69b" width="200"> | <img src="https://github.com/user-attachments/assets/ac8eee16-84cd-46df-81e6-191aada441bd" width="200"> | <img src="https://github.com/user-attachments/assets/2e4efab9-d68b-4b9d-b792-ab0090b42807" width="200"> |
 
 | Settings | History | Best Scores |
 |----------|---------|-------------|
-| _Add screenshot_ | _Add screenshot_ | _Add screenshot_ |
+| <img src="https://github.com/user-attachments/assets/23de7306-f211-40c7-949a-92ee9588be0e" width="200"> | <img src="https://github.com/user-attachments/assets/9e0ef25b-68c5-413f-9c59-a0f9852c0892" width="200"> | <img src="https://github.com/user-attachments/assets/9132ac90-2d04-4d9c-a66e-5502868972f2" width="200"> |
 
 </div>
 
